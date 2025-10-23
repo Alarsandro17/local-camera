@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Permitir HTTP en redes locales -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">192.168.1.20</domain>
+    </domain-config>
+
+    <!-- Opción global para todas las IP locales -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
